@@ -1,5 +1,7 @@
 # 7TV для Sunbird
 
+Русский · [English](README-EN.md)
+
 Плагин для Discord с Sunbird на Windows x64. Добавляет кнопку **7TV** рядом с полем ввода. Можно искать смайлики по имени, сохранять избранное и открывать последние 30 отправленных смайликов. В чат уходит ссылка на изображение с CDN 7TV.
 
 **[Скачать 7TV для Windows x64](https://github.com/notdmitriydesh/7tv-sunbird/releases/latest)** · В разделе **Assets** выберите архив, который заканчивается на `-win64.zip`. В архиве **Source code** нет готовой DLL.
